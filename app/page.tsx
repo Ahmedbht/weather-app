@@ -2,7 +2,7 @@
 import { useState } from "react";
  export default function Home(){
   const [city, setcity] = useState("");
-  const [weather, setweather] = useState<any | null>(null);
+  const [weather, setweather] = useState<string | null>(null);
   const [loading, setloading] = useState(false);
   const [error, seterror] = useState(null);
 
